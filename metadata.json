@@ -1,0 +1,5 @@
+{
+  "name": "Psalmen Zoeker NBV21",
+  "description": "Een webapplicatie om psalmen op te zoeken in de NBV21 bijbelvertaling met behulp van de Gemini API. Voer een psalmnummer in en ontvang de volledige tekst, prachtig opgemaakt.",
+  "requestFramePermissions": []
+}
